@@ -13,10 +13,12 @@
     margin: 0px;
     padding: 0px;
     font-size: 1em;
+    
 }
 body,html{
     background-color: gray;
     min-height: 100vh;
+    font-family: var(--fonte1);
 }
 header{
     background-color: black;
@@ -66,7 +68,7 @@ section{
     background-attachment: fixed;
 }
 section.imagem > p {
-    width: 350px;
+    width: 60vw;
     padding: 5px;
     background-color: rgba(0, 0, 0, 0.514);
     text-shadow: 1px 1px 0px black;
